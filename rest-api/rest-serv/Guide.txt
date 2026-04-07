@@ -1,0 +1,19 @@
+
+# GUIDE TO REST API BARE BONES
+# Representational State Transfer Application Programming Interface
+
+# php home
+C:\xampp\htdocs\jayvee_public\rest-serv
+
+# users schema with sample data.
+Users.txt
+
+# heidisql or phpmyadmin
+use student database
+
+# using cpp as client
+c:\cpp\restclient.cpp
+
+# using other client e.g. win desktop app.
+test workspace
+

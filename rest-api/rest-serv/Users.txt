@@ -1,0 +1,32 @@
+
+use student;
+
+create table users (
+	user_id		char(20) not null,
+	registered	char(1) not null default 'N',
+	primary key (user_id)
+);
+
+-- sample data
+INSERT INTO users (user_id, registered) VALUES
+('A1023', 'Y'),
+('B7781', 'N'),
+('C5542', 'Y'),
+('D9910', 'N'),
+('E3321', 'Y'),
+('F8744', 'Y'),
+('G1102', 'N'),
+('H6633', 'Y'),
+('I9087', 'N'),
+('J4455', 'Y'),
+('K2201', 'N'),
+('L7788', 'Y'),
+('M3344', 'N'),
+('N5566', 'Y'),
+('O8899', 'N'),
+('P1029', 'Y'),
+('Q6677', 'N'),
+('R4433', 'Y'),
+('S2211', 'N'),
+('T9900', 'Y');
+
